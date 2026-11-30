@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <rect width="100" height="100" rx="24" fill="#293B59"/>
+    <text x="50" y="59"
+          font-family="Inter, Arial, sans-serif"
+          font-size="28"
+          font-weight="500"
+          letter-spacing="-0.5"
+          text-anchor="middle"
+          fill="#FFFFFF">SNÖ<tspan fill="#D18DA7">.</tspan></text>
+</svg>
